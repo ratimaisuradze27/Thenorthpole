@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop - The North Pole</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="shop.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- header -->
+    <header class="header">
+      <a href="index.html" class="logo">THENORTHPOLE</a>
+      <nav class="nav">
+        <a href="shop.html">SHOP</a>
+        <a href="index.html#about">ABOUT</a>
+        <a href="groups.html">GROUPS</a>
+        <a href="index.html#contact">CONTACT</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="search-box">
+          <input type="text" placeholder="SEARCH..." />
+        </div>
+
+        <div class="user">
+          <a href="login.html" class="user">
+            <span class="icon">👤</span>
+            <span>Log In</span>
+          </a>
+        </div>
+
+        <div class="cart">
+          <span class="icon">🛒</span>
+          <span>0</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="shop-container">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <ul>
+          <li>All Products</li>
+          <li>Backpacks</li>
+          <li>Duffle Bags</li>
+          <li>New Arrivals</li>
+          <li>Travel Packs</li>
+        </ul>
+
+        <h3>Filter by</h3>
+        <div class="filter-block">
+          <p>Price</p>
+          <div class="price-range"></div>
+          <div class="price-values">
+            <span>$45</span>
+            <span>$130</span>
+          </div>
+        </div>
+
+        <div class="filter-block">
+          <p>Color</p>
+        </div>
+      </aside>
+
+      <!-- Products Grid -->
+      <main class="products">
+        <div class="products-header">
+          <h1>All Products</h1>
+          <p class="category-desc">
+            This is your category description. It’s a great place to tell
+            customers what this category is about, connect with your audience
+            and draw attention to your products.
+          </p>
+        </div>
+
+        <div class="product-grid">
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/CANVAS BACKPACK.webp" alt="Canvas Backpack" />
+            </div>
+            <h4>Canvas Backpack</h4>
+            <p class="price">$75.00</p>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/URBAN BACKPACK.avif" alt="Urban Backpack" />
+            </div>
+            <h4>Urban Backpack</h4>
+            <p class="price">$75.00</p>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/TECHNICAL PACK.webp" alt="Technical Pack" />
+            </div>
+            <h4>Technical Pack</h4>
+            <p class="price">$130.00</p>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/CAMO BACKPACK.webp" alt="Camo Backpack" />
+            </div>
+            <h4>Camo Backpack</h4>
+            <p class="price">$95.00</p>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/DUFFLE BAG.avif" alt="Duffle Bag" />
+            </div>
+            <h4>Duffle Bag</h4>
+            <p class="price">$85.00</p>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/TRAVEL PACK.avif" alt="Travel Pack" />
+            </div>
+            <h4>Travel Pack</h4>
+            <p class="price">$130.00</p>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
